@@ -1,0 +1,7 @@
+baseURL = "https://compactkitchenpantry.pages.dev/"
+languageCode = "en-us"
+title = "Compact Kitchen & Pantry | Small Space Organization"
+
+[params]
+  description = "Smart small kitchen organization, aesthetic pantry makeovers & space-saving gadgets for tiny apartments. Daily practical tips & tested finds."
+  handle = "@compactkitchenpantry"
