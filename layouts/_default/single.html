@@ -1,5 +1,11 @@
 {{ define "main" }}
 <article>
+  {{ with .Params.episode_no }}
+  <div class="meta-row" style="margin-bottom:.65rem;">
+    <span class="cat-pill">Apartment 4B &middot; Ep {{ printf "%02d" . }}</span>
+    {{ with $.Params.zone_name }}<span>{{ . }}</span>{{ end }}
+  </div>
+  {{ end }}
   <h1>{{ .Title }}</h1>
   {{ if or (not .Date.IsZero) .Params.categories }}
   <div class="meta-row">
@@ -9,6 +15,9 @@
     {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}
     {{ if gt .ReadingTime 0 }}<span>{{ .ReadingTime }} min read</span>{{ end }}
   </div>
+  {{ end }}
+  {{ with .Params.hero_image }}
+  <img src="{{ . | relURL }}" alt="{{ $.Title }}" style="width:100%;height:auto;border-radius:8px;margin-bottom:1.5rem;border:1px solid var(--line);" loading="eager">
   {{ end }}
   <div class="prose">
     {{ .Content }}

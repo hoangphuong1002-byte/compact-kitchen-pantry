@@ -4,6 +4,7 @@
 
 ## Core Pages
 - [Home](https://compactkitchenpantry.pages.dev/): Latest small kitchen and pantry organization guides.
+- [Apartment 4B Kitchen Tour](https://compactkitchenpantry.pages.dev/apartment-4b/): Zone-by-zone map and episode timeline of our 78 sq ft rental galley kitchen.
 - [All Guides](https://compactkitchenpantry.pages.dev/posts/): Complete index of step-by-step organizing articles.
 - [About](https://compactkitchenpantry.pages.dev/about/): Editorial mission and focus areas.
 - [Privacy Policy](https://compactkitchenpantry.pages.dev/privacy-policy/): Static site privacy notice.
