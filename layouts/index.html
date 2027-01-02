@@ -1,9 +1,18 @@
 {{ define "main" }}
-<h1>{{ .Site.Title }}</h1>
-<p>{{ .Site.Params.description }}</p>
-<ul class="posts">
+<section class="hero">
+  <h1>Small Kitchen &amp; Pantry Guides That Actually Fit Tiny Apartments</h1>
+  <p>{{ .Site.Params.description }}</p>
+</section>
+<ul class="post-list">
   {{ range first 20 (where .Site.RegularPages "Section" "posts") }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><div class="meta">{{ .Date.Format "January 2, 2006" }}</div></li>
+  <li class="post-item">
+    <a class="post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <div class="meta-row" style="margin-bottom:0;">
+      {{ with .Params.categories }}<span class="cat-pill">{{ index . 0 }}</span>{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    </div>
+    {{ with .Summary }}<p class="post-excerpt">{{ . | plainify | truncate 150 }}</p>{{ end }}
+  </li>
   {{ end }}
 </ul>
 {{ end }}

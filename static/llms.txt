@@ -1,0 +1,19 @@
+# Compact Kitchen & Pantry
+
+> Practical, renter-friendly small kitchen organization guides, pantry makeovers, and space-saving storage setups for apartments and compact homes.
+
+## Core Pages
+- [Home](https://compactkitchenpantry.pages.dev/): Latest small kitchen and pantry organization guides.
+- [All Guides](https://compactkitchenpantry.pages.dev/posts/): Complete index of step-by-step organizing articles.
+- [About](https://compactkitchenpantry.pages.dev/about/): Editorial mission and focus areas.
+- [Privacy Policy](https://compactkitchenpantry.pages.dev/privacy-policy/): Static site privacy notice.
+- [Affiliate Disclosure](https://compactkitchenpantry.pages.dev/affiliate-disclosure/): Amazon Associates disclosure.
+
+## Featured Guides
+- [Clear Lazy Susan Turntable: Small Fridge Organization Must-Have](https://compactkitchenpantry.pages.dev/posts/360-degree-clear-lazy-susan-turntable-for-fridge-b07def9012/)
+- [How to Organize a Small Pantry on a Tight Budget](https://compactkitchenpantry.pages.dev/posts/how-to-organize-a-small-pantry-on-a-tight-budget/)
+- [Under Sink Kitchen Storage Guide: Tame Plumbing Clutter Fast](https://compactkitchenpantry.pages.dev/posts/under-sink-kitchen-storage-guide-tame-plumbing-clutter-fast/)
+- [No-Drill Apartment Kitchen Hacks That Maximize Every Inch](https://compactkitchenpantry.pages.dev/posts/no-drill-apartment-kitchen-hacks-that-maximize-every-inch/)
+- [Small Kitchen Countertop Solutions That Free Up Prep Space](https://compactkitchenpantry.pages.dev/posts/small-kitchen-countertop-solutions-that-free-up-prep-space/)
+- [Spice Rack and Drawer Organizer Ideas for Tiny Kitchens](https://compactkitchenpantry.pages.dev/posts/spice-rack-and-drawer-organizer-ideas-for-tiny-kitchens/)
+- [Compact Coffee Bar and Beverage Station Setup for Apartments](https://compactkitchenpantry.pages.dev/posts/compact-coffee-bar-and-beverage-station-setup-for-apartments/)

@@ -1,7 +1,37 @@
 {{ define "main" }}
 <article>
   <h1>{{ .Title }}</h1>
-  {{ if not .Date.IsZero }}<div class="meta">{{ .Date.Format "January 2, 2006" }}{{ with .Params.categories }} &middot; {{ delimit . ", " }}{{ end }}</div>{{ end }}
-  {{ .Content }}
+  {{ if or (not .Date.IsZero) .Params.categories }}
+  <div class="meta-row">
+    {{ with .Params.categories }}
+      {{ range . }}<span class="cat-pill">{{ . }}</span>{{ end }}
+    {{ end }}
+    {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}
+    {{ if gt .ReadingTime 0 }}<span>{{ .ReadingTime }} min read</span>{{ end }}
+  </div>
+  {{ end }}
+  <div class="prose">
+    {{ .Content }}
+  </div>
 </article>
+
+{{ if eq .Section "posts" }}
+  {{ $related := first 3 (where (where .Site.RegularPages "Section" "posts") "Permalink" "ne" .Permalink) }}
+  {{ if $related }}
+  <section class="related" aria-label="More kitchen guides">
+    <h2>More Small Kitchen Guides</h2>
+    <ul class="post-list">
+      {{ range $related }}
+      <li class="post-item">
+        <a class="post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <div class="meta-row" style="margin-bottom:0;">
+          {{ with .Params.categories }}<span class="cat-pill">{{ index . 0 }}</span>{{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+{{ end }}
 {{ end }}
