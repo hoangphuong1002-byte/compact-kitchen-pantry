@@ -4,6 +4,10 @@ date: 2026-12-31T00:36:46-05:00
 draft: false
 categories: ["Spice Rack & Drawer Organizers"]
 tags: ["spice rack", "drawer organizers", "kitchen tips"]
+episode_no: 6
+chapter: "Chapter 2: Daily Cooking"
+zone_name: "Zone 5 — Narrow Stove-Side Drawer"
+hero_image: "/images/posts/spice-rack-and-drawer-organizer-ideas-for-tiny-kitchens.jpg"
 ---
 
 ## Solving the Small Kitchen Storage Conundrum with a Spice Rack and Drawer Organizer

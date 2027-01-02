@@ -4,6 +4,10 @@ date: 2026-12-31T00:36:46-05:00
 draft: false
 categories: ["Coffee Bar & Beverage Station"]
 tags: ["coffee bar", "apartment kitchen", "beverage station"]
+episode_no: 7
+chapter: "Chapter 2: Daily Cooking"
+zone_name: "Zone 7 — Morning Coffee Corner"
+hero_image: "/images/posts/compact-coffee-bar-and-beverage-station-setup-for-apartments.jpg"
 ---
 
 Solving the Small Kitchen Coffee Conundrum: A Compact Coffee Bar Solution
